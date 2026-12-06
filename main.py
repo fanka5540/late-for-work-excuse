@@ -1,13 +1,13 @@
 """Contest entry for "One Line Only: The Late-for-Work Excuse Contest".
 
 One excuse for being late that is not traffic, alarms or flat tyres:
-a houseplant with receipts, an agenda, and absolutely no mercy.
-Writes the entry line to /output/entry.txt (UTF-8, newline-terminated).
+a funeral procession for the office printer that it felt wrong to overtake.
+Writes the entry line to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "Sorry I'm late — my houseplant staged an intervention about my life choices, and honestly, it brought receipts."
+LINE = "Sorry I'm late — I got stuck behind a funeral procession for the office printer, and it felt wrong to overtake."
 OUTPUT_PATH = "/output/entry.txt"
 
 
